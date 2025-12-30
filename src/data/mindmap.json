@@ -27,6 +27,23 @@
           "id": "water",
           "title": "Water-Soluble Vitamins",
           "summary": "Not stored, excess excreted"
+        },
+        {
+          "id": "protein",
+          "title": "Protein-Soluble Vitamins",
+          "summary": "Not stored, excess excreted",
+          "children": [
+            {
+              "id": "vitaminb12",
+              "title": "Vitamin B12",
+              "summary": "Essential for nerve function and blood formation"
+            },
+            {
+              "id": "vitamink",
+              "title": "Vitamin K",
+              "summary": "Crucial for blood clotting and bone health"
+            }
+          ]
         }
       ]
     },
