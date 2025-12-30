@@ -1,0 +1,39 @@
+{
+  "id": "root",
+  "title": "Vitamins in Human Body",
+  "summary": "Essential micronutrients required for normal metabolic function, growth, and overall health.",
+  "children": [
+    {
+      "id": "dietary",
+      "title": "Dietary Sources",
+      "summary": "Obtained from fruits, vegetables, grains, and animal products"
+    },
+    {
+      "id": "roles",
+      "title": "Key Bodily Roles",
+      "summary": "Energy production, immunity, and cell repair"
+    },
+    {
+      "id": "classification",
+      "title": "Vitamin Classification",
+      "summary": "Grouped based on solubility",
+      "children": [
+        {
+          "id": "fat",
+          "title": "Fat-Soluble Vitamins",
+          "summary": "Stored in body fat and liver"
+        },
+        {
+          "id": "water",
+          "title": "Water-Soluble Vitamins",
+          "summary": "Not stored, excess excreted"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health Impact & Balance",
+      "summary": "Deficiency and excess affect health"
+    }
+  ]
+}
